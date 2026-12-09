@@ -1045,6 +1045,35 @@
           "currency": "636F7265756D3331383639343735623200000000"
         }
       }
+    },
+    {
+      "denom": "*TBD*",
+      "token_name": "AGENTIC",
+      "decimals": 6,
+      "description": "AGENTIC token is the Utility Token for the Fintech Wave agentic-web3 platform, AI Agent.",
+      "ibc_info": {},
+      "logo_URIs": {
+        "png": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/agentic/images/agentic.png",
+        "svg": "https://raw.githubusercontent.com/tokenize-x/token-registry/master/files/agentic/images/agentic.svg"
+      },
+      "urls": {
+        "website": "https://fintechwave.ai",
+        "github": "",
+        "whitepaper": ""
+      },
+      "social_media": {
+        "twitter": "https://x.com/FintechWave",
+        "telegram": "",
+        "discord": ""
+      },
+      "extra": {
+        "xrpl_info": {
+          "precision": 6,
+          "source_chain": "XRPL",
+          "issuer": "rwUaawaWswivsrBHNNDkS7zZZHWBgUH1g",
+          "currency": "4147454E54494300000000000000000000000000"
+        }
+      }
     }
   ]
 }
